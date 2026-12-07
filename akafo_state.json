@@ -1,102 +1,156 @@
 {
-  "57bdd992-c769-43a3-8d04-1c75dfb4eb84": {
-    "id": "57bdd992-c769-43a3-8d04-1c75dfb4eb84",
-    "object_id": "588-Sammelobjekt",
-    "title": "Campusallee 4",
+  "7d070e01-a60f-42e7-8754-7648afcfedc9": {
+    "id": "7d070e01-a60f-42e7-8754-7648afcfedc9",
+    "object_id": "582-Sammelobjekt",
+    "title": "Eulenbaumstraße 243-253 - Apartment",
     "description": "",
     "address": {
-      "street": "Campusallee",
-      "house_number": "4",
-      "postal_code": "42579",
-      "city": "Heiligenhaus",
+      "street": "Eulenbaumstraße",
+      "house_number": "243-253",
+      "postal_code": "44801",
+      "city": "Bochum",
       "district": "",
       "country": "DEU",
-      "full_address": "Campusallee 4, 42579 Heiligenhaus"
+      "full_address": "Eulenbaumstraße 243-253, 44801 Bochum"
     },
     "details": {
-      "size": "0.00",
+      "size": "20.00",
       "rooms": "1.0",
-      "rent": "370.00",
-      "rent_total": "370.00",
-      "rent_range": "370,00",
+      "rent": "399.00",
+      "rent_total": "399.00",
+      "rent_range": "399",
       "available_housing_types": [
-        "Zimmer_in_2er-WG_(möbliert)"
+        "Apartment_(möbliert)"
       ],
       "housing_offer_for": [
-        "Einzelperson",
-        "Studierende_der_Hochschule_Bochum_in_Heiligenhaus"
+        "Studierende_einer_Hochschule_in_Bochum"
       ],
       "type": "apartment"
     },
     "features": [],
     "images": [
       {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_90994a09-adcd-4b21-8f84-98e14c07c1b1.jpg",
-        "title": "Zimmer (1)",
-        "type": "image",
-        "is_main": false
-      },
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_6ae2ada4-4fc7-43aa-b3ae-816a2680bd83.jpg",
-        "title": "Zimmer (2)",
-        "type": "image",
-        "is_main": false
-      },
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_c02ab108-23cd-48df-be7a-a2f983396556.jpg",
-        "title": "Küche (1)",
-        "type": "image",
-        "is_main": false
-      },
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_d285872b-16e5-4ae1-af84-33745980b533.jpg",
-        "title": "Küche (2)",
-        "type": "image",
-        "is_main": false
-      },
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_d8531f17-f716-4d35-a260-5081d027e5f8.jpg",
-        "title": "Küche (3)",
-        "type": "image",
-        "is_main": false
-      },
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_c8d22b4c-662d-4f5d-a5d9-1f784affa591.jpg",
-        "title": "Badezimmer (1)",
-        "type": "image",
-        "is_main": false
-      },
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_10a611c6-c4cb-4d74-931b-89967d3a005a.jpg",
-        "title": "Badezimmer (2)",
-        "type": "image",
-        "is_main": false
-      },
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_0fbecf07-a2ba-425e-b314-ed910462e81d.jpg",
-        "title": "Badezimmer (3)",
-        "type": "image",
-        "is_main": false
-      },
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/57bdd992-c769-43a3-8d04-1c75dfb4eb84/akafoe_bochum_538eaead-c537-4a2f-8c1e-b615eed51bb0.jpg",
-        "title": "Campusalle 2-4",
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/7d070e01-a60f-42e7-8754-7648afcfedc9/akafoe_bochum_a66e4a8b-c78f-4bc1-96a1-c758e80f7ab5.jpg",
+        "title": "Eulenbaumstr. 243-253",
         "type": "image",
         "is_main": true
       }
     ],
     "contact": {
-      "name": "Dennis Bauch",
+      "name": "Kerstin Möller",
       "email": "akafoe-bochum@interessentenanfragen.de",
       "phone": ""
     },
     "availability": {
-      "available_from": "2027-01-06",
+      "available_from": "2027-01-01",
       "available": true,
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-07T07:00:09+00:00"
+    "updated_at": "2026-12-07T15:00:24+00:00"
+  },
+  "07532cc9-bae3-459c-b216-4829809539fd": {
+    "id": "07532cc9-bae3-459c-b216-4829809539fd",
+    "object_id": "583-Sammelobjekt",
+    "title": "Markstr. 105 - WG-Zimmer",
+    "description": "",
+    "address": {
+      "street": "Markstraße",
+      "house_number": "105",
+      "postal_code": "44801",
+      "city": "Bochum",
+      "district": "",
+      "country": "DEU",
+      "full_address": "Markstraße 105, 44801 Bochum"
+    },
+    "details": {
+      "size": "16.00",
+      "rooms": "1.0",
+      "rent": "339.00",
+      "rent_total": "339.00",
+      "rent_range": "339-361",
+      "available_housing_types": [
+        "Zimmer_in_2er-WG_(möbliert)"
+      ],
+      "housing_offer_for": [
+        "Studierende_einer_Hochschule_in_Bochum"
+      ],
+      "type": "apartment"
+    },
+    "features": [],
+    "images": [
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/07532cc9-bae3-459c-b216-4829809539fd/akafoe_bochum_1b3d8be4-3cb3-4f09-98d4-2f65cc8b90a9.jpg",
+        "title": "Markstr. 105",
+        "type": "image",
+        "is_main": true
+      }
+    ],
+    "contact": {
+      "name": "Kerstin Möller",
+      "email": "akafoe-bochum@interessentenanfragen.de",
+      "phone": ""
+    },
+    "availability": {
+      "available_from": "2027-02-01",
+      "available": true,
+      "wbs_required": false,
+      "pets_allowed": false
+    },
+    "updated_at": "2026-12-07T15:00:24+00:00"
+  },
+  "eedd4923-aa24-4507-ad72-ee38c01c0449": {
+    "id": "eedd4923-aa24-4507-ad72-ee38c01c0449",
+    "object_id": "515-Sammelobjekt",
+    "title": "Auf der Papenburg 17-21 - Apartment",
+    "description": "möbliert",
+    "address": {
+      "street": "Auf der Papenburg",
+      "house_number": "17-21",
+      "postal_code": "44801",
+      "city": "Bochum",
+      "district": "",
+      "country": "DEU",
+      "full_address": "Auf der Papenburg 17-21, 44801 Bochum"
+    },
+    "details": {
+      "size": "12.00",
+      "rooms": "1.0",
+      "rent": "385.00",
+      "rent_total": "385.00",
+      "rent_range": "385",
+      "available_housing_types": [
+        "Apartment_(möbliert)"
+      ],
+      "housing_offer_for": [
+        "Studierende_einer_Hochschule_in_Bochum"
+      ],
+      "type": "apartment"
+    },
+    "features": [
+      "WG geeignet",
+      "möbliert"
+    ],
+    "images": [
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/eedd4923-aa24-4507-ad72-ee38c01c0449/akafoe_bochum_22b63b00-029d-4705-9988-70e3541bd2c7.jpg",
+        "title": "Auf der Papenburg 17-21",
+        "type": "image",
+        "is_main": true
+      }
+    ],
+    "contact": {
+      "name": "Kerstin Möller",
+      "email": "akafoe-bochum@interessentenanfragen.de",
+      "phone": ""
+    },
+    "availability": {
+      "available_from": "2026-12-16",
+      "available": true,
+      "wbs_required": false,
+      "pets_allowed": false
+    },
+    "updated_at": "2026-12-07T15:00:24+00:00"
   },
   "408344e2-2920-49db-b912-8e2659a93b05": {
     "id": "408344e2-2920-49db-b912-8e2659a93b05",
@@ -147,7 +201,7 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-07T07:00:09+00:00"
+    "updated_at": "2026-12-07T15:00:23+00:00"
   },
   "a0eec5e3-48c7-413f-82ab-51d688535135": {
     "id": "a0eec5e3-48c7-413f-82ab-51d688535135",
@@ -200,6 +254,6 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-07T07:00:09+00:00"
+    "updated_at": "2026-12-07T15:00:22+00:00"
   }
 }
