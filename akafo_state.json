@@ -1,28 +1,29 @@
 {
-  "7d070e01-a60f-42e7-8754-7648afcfedc9": {
-    "id": "7d070e01-a60f-42e7-8754-7648afcfedc9",
-    "object_id": "582-Sammelobjekt",
-    "title": "Eulenbaumstraße 243-253 - Apartment",
+  "85ddf299-eefe-4a7b-9657-34eca30a8cc8": {
+    "id": "85ddf299-eefe-4a7b-9657-34eca30a8cc8",
+    "object_id": "570-Sammelobjekt",
+    "title": "Zimmer in Laerholzstraße 7 - 13b - Preisspanne: 240 € - 329 €",
     "description": "",
     "address": {
-      "street": "Eulenbaumstraße",
-      "house_number": "243-253",
+      "street": "Laerholzstraße",
+      "house_number": "7-13b",
       "postal_code": "44801",
       "city": "Bochum",
       "district": "",
       "country": "DEU",
-      "full_address": "Eulenbaumstraße 243-253, 44801 Bochum"
+      "full_address": "Laerholzstraße 7-13b, 44801 Bochum"
     },
     "details": {
-      "size": "20.00",
+      "size": "11.00",
       "rooms": "1.0",
-      "rent": "399.00",
-      "rent_total": "399.00",
-      "rent_range": "399",
+      "rent": "0.00",
+      "rent_total": "0.00",
+      "rent_range": "323,00",
       "available_housing_types": [
-        "Apartment_(möbliert)"
+        "Zimmer_in_2er-WG_(unmöbliert)"
       ],
       "housing_offer_for": [
+        "Einzelperson",
         "Studierende_einer_Hochschule_in_Bochum"
       ],
       "type": "apartment"
@@ -30,24 +31,72 @@
     "features": [],
     "images": [
       {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/7d070e01-a60f-42e7-8754-7648afcfedc9/akafoe_bochum_a66e4a8b-c78f-4bc1-96a1-c758e80f7ab5.jpg",
-        "title": "Eulenbaumstr. 243-253",
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_07f97b3e-a4d1-4a11-b8cb-d8d868bf0acd.jpg",
+        "title": "Zimmer (1)",
+        "type": "image",
+        "is_main": false
+      },
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_bcb1d77c-8769-4bc3-9423-71579b99c59f.jpg",
+        "title": "Zimmer (2)",
+        "type": "image",
+        "is_main": false
+      },
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_8f8245bb-f13a-4dfd-828b-1fdeaf69f582.jpg",
+        "title": "Küche (1)",
+        "type": "image",
+        "is_main": false
+      },
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_2f201d5b-081e-48a4-9b24-1b45c382d4b5.jpg",
+        "title": "Küche (2)",
+        "type": "image",
+        "is_main": false
+      },
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_8bb74445-0396-4a54-b4ce-5ab8f1d36472.jpg",
+        "title": "Küche (3)",
+        "type": "image",
+        "is_main": false
+      },
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_42c41a5e-1023-40e2-b744-46767fb45ff2.jpg",
+        "title": "Küche (4)",
+        "type": "image",
+        "is_main": false
+      },
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_49771625-8988-4af2-b900-385faa91a34c.jpg",
+        "title": "Badezimmer (1)",
+        "type": "image",
+        "is_main": false
+      },
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_585f31cc-ee4f-480f-8d7e-1165ff707d61.jpg",
+        "title": "Badezimmer (2)",
+        "type": "image",
+        "is_main": false
+      },
+      {
+        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/85ddf299-eefe-4a7b-9657-34eca30a8cc8/akafoe_bochum_cf5584d2-c25a-401d-ad0d-c7aeeff23606.jpg",
+        "title": "Studidorf",
         "type": "image",
         "is_main": true
       }
     ],
     "contact": {
-      "name": "Kerstin Möller",
+      "name": "Dennis Bauch",
       "email": "akafoe-bochum@interessentenanfragen.de",
       "phone": ""
     },
     "availability": {
-      "available_from": "2027-01-01",
+      "available_from": "2027-01-06",
       "available": true,
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-08T07:00:12+00:00"
+    "updated_at": "2026-12-08T15:00:15+00:00"
   },
   "07532cc9-bae3-459c-b216-4829809539fd": {
     "id": "07532cc9-bae3-459c-b216-4829809539fd",
@@ -97,60 +146,7 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-08T07:00:12+00:00"
-  },
-  "eedd4923-aa24-4507-ad72-ee38c01c0449": {
-    "id": "eedd4923-aa24-4507-ad72-ee38c01c0449",
-    "object_id": "515-Sammelobjekt",
-    "title": "Auf der Papenburg 17-21 - Apartment",
-    "description": "möbliert",
-    "address": {
-      "street": "Auf der Papenburg",
-      "house_number": "17-21",
-      "postal_code": "44801",
-      "city": "Bochum",
-      "district": "",
-      "country": "DEU",
-      "full_address": "Auf der Papenburg 17-21, 44801 Bochum"
-    },
-    "details": {
-      "size": "12.00",
-      "rooms": "1.0",
-      "rent": "385.00",
-      "rent_total": "385.00",
-      "rent_range": "385",
-      "available_housing_types": [
-        "Apartment_(möbliert)"
-      ],
-      "housing_offer_for": [
-        "Studierende_einer_Hochschule_in_Bochum"
-      ],
-      "type": "apartment"
-    },
-    "features": [
-      "WG geeignet",
-      "möbliert"
-    ],
-    "images": [
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/eedd4923-aa24-4507-ad72-ee38c01c0449/akafoe_bochum_22b63b00-029d-4705-9988-70e3541bd2c7.jpg",
-        "title": "Auf der Papenburg 17-21",
-        "type": "image",
-        "is_main": true
-      }
-    ],
-    "contact": {
-      "name": "Kerstin Möller",
-      "email": "akafoe-bochum@interessentenanfragen.de",
-      "phone": ""
-    },
-    "availability": {
-      "available_from": "2026-12-16",
-      "available": true,
-      "wbs_required": false,
-      "pets_allowed": false
-    },
-    "updated_at": "2026-12-08T07:00:12+00:00"
+    "updated_at": "2026-12-08T15:00:14+00:00"
   },
   "408344e2-2920-49db-b912-8e2659a93b05": {
     "id": "408344e2-2920-49db-b912-8e2659a93b05",
@@ -201,7 +197,7 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-08T07:00:11+00:00"
+    "updated_at": "2026-12-08T15:00:14+00:00"
   },
   "a0eec5e3-48c7-413f-82ab-51d688535135": {
     "id": "a0eec5e3-48c7-413f-82ab-51d688535135",
@@ -254,6 +250,6 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-08T07:00:11+00:00"
+    "updated_at": "2026-12-08T15:00:14+00:00"
   }
 }
