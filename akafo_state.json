@@ -1,54 +1,4 @@
 {
-  "07532cc9-bae3-459c-b216-4829809539fd": {
-    "id": "07532cc9-bae3-459c-b216-4829809539fd",
-    "object_id": "583-Sammelobjekt",
-    "title": "Markstr. 105 - WG-Zimmer",
-    "description": "",
-    "address": {
-      "street": "Markstraße",
-      "house_number": "105",
-      "postal_code": "44801",
-      "city": "Bochum",
-      "district": "",
-      "country": "DEU",
-      "full_address": "Markstraße 105, 44801 Bochum"
-    },
-    "details": {
-      "size": "16.00",
-      "rooms": "1.0",
-      "rent": "339.00",
-      "rent_total": "339.00",
-      "rent_range": "339-361",
-      "available_housing_types": [
-        "Zimmer_in_2er-WG_(möbliert)"
-      ],
-      "housing_offer_for": [
-        "Studierende_einer_Hochschule_in_Bochum"
-      ],
-      "type": "apartment"
-    },
-    "features": [],
-    "images": [
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/07532cc9-bae3-459c-b216-4829809539fd/akafoe_bochum_1b3d8be4-3cb3-4f09-98d4-2f65cc8b90a9.jpg",
-        "title": "Markstr. 105",
-        "type": "image",
-        "is_main": true
-      }
-    ],
-    "contact": {
-      "name": "Kerstin Möller",
-      "email": "akafoe-bochum@interessentenanfragen.de",
-      "phone": ""
-    },
-    "availability": {
-      "available_from": "2027-02-01",
-      "available": true,
-      "wbs_required": false,
-      "pets_allowed": false
-    },
-    "updated_at": "2026-12-13T15:00:13+00:00"
-  },
   "408344e2-2920-49db-b912-8e2659a93b05": {
     "id": "408344e2-2920-49db-b912-8e2659a93b05",
     "object_id": "585-Sammelobjekt",
@@ -98,7 +48,7 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-13T15:00:12+00:00"
+    "updated_at": "2026-12-14T15:00:20+00:00"
   },
   "a0eec5e3-48c7-413f-82ab-51d688535135": {
     "id": "a0eec5e3-48c7-413f-82ab-51d688535135",
@@ -151,6 +101,6 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-13T15:00:12+00:00"
+    "updated_at": "2026-12-14T15:00:20+00:00"
   }
 }
