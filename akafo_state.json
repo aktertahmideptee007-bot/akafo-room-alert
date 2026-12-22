@@ -1,157 +1,4 @@
 {
-  "f7d06fd2-2739-471c-8773-7d2a6ece36fa": {
-    "id": "f7d06fd2-2739-471c-8773-7d2a6ece36fa",
-    "object_id": "583-Sammelobjekt",
-    "title": "Markstr. 105 - WG-Zimmer",
-    "description": "",
-    "address": {
-      "street": "Markstraße",
-      "house_number": "105",
-      "postal_code": "44801",
-      "city": "Bochum",
-      "district": "",
-      "country": "DEU",
-      "full_address": "Markstraße 105, 44801 Bochum"
-    },
-    "details": {
-      "size": "16.00",
-      "rooms": "1.0",
-      "rent": "339.00",
-      "rent_total": "339.00",
-      "rent_range": "339",
-      "available_housing_types": [
-        "Zimmer_in_2er-WG_(möbliert)"
-      ],
-      "housing_offer_for": [
-        "Studierende_einer_Hochschule_in_Bochum"
-      ],
-      "type": "apartment"
-    },
-    "features": [],
-    "images": [
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/f7d06fd2-2739-471c-8773-7d2a6ece36fa/akafoe_bochum_1b3d8be4-3cb3-4f09-98d4-2f65cc8b90a9.jpg",
-        "title": "Markstr. 105",
-        "type": "image",
-        "is_main": true
-      }
-    ],
-    "contact": {
-      "name": "Kerstin Möller",
-      "email": "akafoe-bochum@interessentenanfragen.de",
-      "phone": ""
-    },
-    "availability": {
-      "available_from": "2027-02-01",
-      "available": true,
-      "wbs_required": false,
-      "pets_allowed": false
-    },
-    "updated_at": "2026-12-22T08:00:20+00:00"
-  },
-  "8721a300-e8d3-4732-9c3e-0981cb91f25e": {
-    "id": "8721a300-e8d3-4732-9c3e-0981cb91f25e",
-    "object_id": "515-Sammelobjekt",
-    "title": "Auf der Papenburg 17-21 - Zimmer in WG",
-    "description": "möbliert",
-    "address": {
-      "street": "Auf der Papenburg",
-      "house_number": "17-21",
-      "postal_code": "44801",
-      "city": "Bochum",
-      "district": "",
-      "country": "DEU",
-      "full_address": "Auf der Papenburg 17-21, 44801 Bochum"
-    },
-    "details": {
-      "size": "12.00",
-      "rooms": "1.0",
-      "rent": "336.00",
-      "rent_total": "336.00",
-      "rent_range": "336-347",
-      "available_housing_types": [
-        "Zimmer_in_5er-WG_(möbliert)"
-      ],
-      "housing_offer_for": [
-        "Studierende_einer_Hochschule_in_Bochum"
-      ],
-      "type": "apartment"
-    },
-    "features": [
-      "WG geeignet",
-      "möbliert"
-    ],
-    "images": [
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/8721a300-e8d3-4732-9c3e-0981cb91f25e/akafoe_bochum_22b63b00-029d-4705-9988-70e3541bd2c7.jpg",
-        "title": "Auf der Papenburg 17-21",
-        "type": "image",
-        "is_main": true
-      }
-    ],
-    "contact": {
-      "name": "Kerstin Möller",
-      "email": "akafoe-bochum@interessentenanfragen.de",
-      "phone": ""
-    },
-    "availability": {
-      "available_from": "2027-01-16",
-      "available": true,
-      "wbs_required": false,
-      "pets_allowed": false
-    },
-    "updated_at": "2026-12-22T08:00:20+00:00"
-  },
-  "1160ba27-2267-427c-b3ab-658def79747b": {
-    "id": "1160ba27-2267-427c-b3ab-658def79747b",
-    "object_id": "579-Sammelobjekt",
-    "title": "Overbergstraße 15 - Zimmer in 2er-WG",
-    "description": "",
-    "address": {
-      "street": "Overbergstraße",
-      "house_number": "15",
-      "postal_code": "44801",
-      "city": "Bochum",
-      "district": "",
-      "country": "DEU",
-      "full_address": "Overbergstraße 15, 44801 Bochum"
-    },
-    "details": {
-      "size": "24.00",
-      "rooms": "1.0",
-      "rent": "345.00",
-      "rent_total": "345.00",
-      "rent_range": "345",
-      "available_housing_types": [
-        "Zimmer_in_2er-WG_(unmöbliert)"
-      ],
-      "housing_offer_for": [
-        "Studierende_einer_Hochschule_in_Bochum"
-      ],
-      "type": "apartment"
-    },
-    "features": [],
-    "images": [
-      {
-        "url": "https://fsn1.your-objectstorage.com/akafoe-prod/housing/apartments/1160ba27-2267-427c-b3ab-658def79747b/akafoe_bochum_e40d58ec-1a48-41b5-8bae-f92f98ce24dc.jpg",
-        "title": "Overbergstr. 15",
-        "type": "image",
-        "is_main": true
-      }
-    ],
-    "contact": {
-      "name": "Kerstin Möller",
-      "email": "akafoe-bochum@interessentenanfragen.de",
-      "phone": ""
-    },
-    "availability": {
-      "available_from": "2027-01-01",
-      "available": true,
-      "wbs_required": false,
-      "pets_allowed": false
-    },
-    "updated_at": "2026-12-22T08:00:25+00:00"
-  },
   "408344e2-2920-49db-b912-8e2659a93b05": {
     "id": "408344e2-2920-49db-b912-8e2659a93b05",
     "object_id": "585-Sammelobjekt",
@@ -201,7 +48,7 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-22T08:00:06+00:00"
+    "updated_at": "2026-12-22T15:00:34+00:00"
   },
   "a0eec5e3-48c7-413f-82ab-51d688535135": {
     "id": "a0eec5e3-48c7-413f-82ab-51d688535135",
@@ -254,6 +101,6 @@
       "wbs_required": false,
       "pets_allowed": false
     },
-    "updated_at": "2026-12-22T08:00:04+00:00"
+    "updated_at": "2026-12-22T15:00:33+00:00"
   }
 }
